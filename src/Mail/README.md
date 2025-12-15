@@ -1,4 +1,4 @@
-# Cofoundry.Samples.Mail
+# Mail Sample
 
 This sample shows a couple of examples of how you can use the Cofoundry mail abstraction to send emails, including:
 
@@ -10,7 +10,7 @@ For more information on using email in Cofoundry, [see the mail docs](https://ww
 
 ## To get started:
 
-1. Start up the local-env docker compose file to get the database running. See [local-env docs](../local-dev/README.md) for details.
+1. Start up the local-env docker compose file to get the database running. See [local-env docs](../../local-env/README.md) for details.
 2. Run the website and navigate to "/admin", which will display the setup screen
 3. Enter an application name and setup your user account. Submit the form to complete the site setup. 
 

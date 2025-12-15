@@ -1,4 +1,4 @@
-# Cofoundry.Samples.UserAreas
+# User Areas Sample
 
 The user areas sample solution contains two projects:
 
@@ -21,7 +21,7 @@ In this sample users are added via the admin panel.
 
 ### To get started:
 
-1. Start up the local-env docker compose file to get the database running. See [local-env docs](../local-dev/README.md) for details.
+1. Start up the local-env docker compose file to get the database running. See [local-env docs](../../local-env/README.md) for details.
 2. Run the website and navigate to *"/admin"*, which will display the setup screen
 3. Enter an application name and setup your user account. Submit the form to complete the site setup. 
 
@@ -47,7 +47,7 @@ The registration and verification sample is written using ASP.NET MVC and implem
 
 ### To get started:
 
-1. Create a database named 'Cofoundry.Samples.UserAreas.RegistrationAndVerificationSample' and check the Cofoundry connection string in the appsettings.json file is correct for you SQL Server instance
+1. Start up the local-env docker compose file to get the database running. See [local-env docs](../../local-env/README.md) for details.
 2. Run the website and navigate to *"/admin"*, which will display the setup screen
 3. Enter an application name and setup your user account. Submit the form to complete the site setup. 
 

@@ -1,10 +1,10 @@
-# Cofoundry.Samples.Menus
+# Menus Sample
 
 A bare website showing various examples of creating content editable menus.
 
 #### To get started:
 
-1. Start up the local-env docker compose file to get the database running. See [local-env docs](../local-dev/README.md) for details.
+1. Start up the local-env docker compose file to get the database running. See [local-env docs](../../local-env/README.md) for details.
 2. Run the website and navigate to *"/admin"*, which will display the setup screen
 3. Enter an application name and setup your user account. Submit the form to complete the site setup. 
 4. You can then sign in and configure data in the admin panel or navigate to the hompage to see the manu output.

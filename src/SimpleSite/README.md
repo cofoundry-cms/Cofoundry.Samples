@@ -1,4 +1,4 @@
-# Cofoundry.Samples.SimpleSite
+# SimpleSite Sample
 
 A simple website implementing content management and some framework features including:
 
@@ -16,7 +16,7 @@ A simple website implementing content management and some framework features inc
 
 #### To get started:
 
-1. Start up the local-env docker compose file to get the database running. See [local-env docs](../local-dev/README.md) for details.
+1. Start up the local-env docker compose file to get the database running. See [local-env docs](../../local-env/README.md) for details.
 2. Run the website and navigate to *"/admin"*, which will display the setup screen
 3. Enter an application name and setup your user account. Submit the form to complete the site setup. 
 4. The sample database is pre-seeded with site data, so you can either browse the site or sign in and customize it.
@@ -56,7 +56,7 @@ The main parts of the admin panel we're interested in for this example are the *
 
 ### Code
 
-In this example we've tried to keep things simple and have put all the code into a single project. For more complex applications you'll probably want to split out some of this logic and data access into one or more layers,  [Cofoundry.Samples.SPASite](https://github.com/cofoundry-cms/Cofoundry.Samples.SPASite) is a more structured example that demonstrates one way you might choose do this.
+In this example we've tried to keep things simple and have put all the code into a single project. For more complex applications you'll probably want to split out some of this logic and data access into one or more layers, [SPASite sample](https://github.com/cofoundry-cms/Cofoundry.Samples/blob/main/src/SPASite) is a more structured example that demonstrates one way you might choose do this.
 
 ![Website Solution](assets/WebSolution.png)
 

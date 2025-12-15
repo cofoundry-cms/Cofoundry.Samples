@@ -1,6 +1,6 @@
 # Local Development Environment
 
-Samples are configured to use local databases provisioned via a single [docker compose file](docker-compose-.yml). The first time the compose file is run a backup of each sample database is restored to the SqlServer instance running in docker. Each sample project is already configured to point to the correct database.
+Samples are configured to use local databases provisioned via a single [docker compose file](docker-compose.yml). The first time the compose file is run a backup of each sample database is restored to the SqlServer instance running in docker. Each sample project is already configured to point to the correct database.
 
 ## Getting Started
 
