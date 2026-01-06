@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
   </PropertyGroup>
@@ -11,6 +11,6 @@
     <EmbeddedResource Include="Install\**\*.sql" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Cofoundry.Domain" Version="0.12.4" />
+    <PackageReference Include="Cofoundry.Domain" Version="0.13.0" />
   </ItemGroup>
 </Project>
