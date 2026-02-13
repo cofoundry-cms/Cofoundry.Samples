@@ -12,6 +12,6 @@
   <ItemGroup>
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Cofoundry.Web.Admin" Version="0.13.0" />
+    <PackageReference Include="Cofoundry.Web.Admin" Version="0.13.2" />
   </ItemGroup>
 </Project>

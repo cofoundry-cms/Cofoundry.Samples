@@ -16,7 +16,7 @@
     <Folder Include="App_Data\Emails\" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Cofoundry.Plugins.Imaging.SkiaSharp" Version="0.13.0" />
-    <PackageReference Include="Cofoundry.Web.Admin" Version="0.13.0" />
+    <PackageReference Include="Cofoundry.Plugins.Imaging.SkiaSharp" Version="0.13.2" />
+    <PackageReference Include="Cofoundry.Web.Admin" Version="0.13.2" />
   </ItemGroup>
 </Project>

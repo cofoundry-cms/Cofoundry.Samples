@@ -11,6 +11,6 @@
     <EmbeddedResource Include="Install\**\*.sql" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Cofoundry.Domain" Version="0.13.0" />
+    <PackageReference Include="Cofoundry.Domain" Version="0.13.2" />
   </ItemGroup>
 </Project>
