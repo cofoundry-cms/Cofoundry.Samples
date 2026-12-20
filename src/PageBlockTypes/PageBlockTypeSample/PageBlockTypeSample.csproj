@@ -10,7 +10,7 @@
     <ProjectReference Include="..\PageBlockTypeSample.SharedProject\PageBlockTypeSample.SharedProject.csproj" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Cofoundry.Plugins.Imaging.SkiaSharp" Version="0.13.2" />
-    <PackageReference Include="Cofoundry.Web.Admin" Version="0.13.2" />
+    <PackageReference Include="Cofoundry.Plugins.Imaging.SkiaSharp" Version="0.13.3" />
+    <PackageReference Include="Cofoundry.Web.Admin" Version="0.13.3" />
   </ItemGroup>
 </Project>
